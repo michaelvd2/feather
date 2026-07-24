@@ -52,13 +52,29 @@ a {
 }
 
 .wordmark {
+  display: inline-flex;
+  align-items: flex-end;
   color: #0f1b31;
   font-family: var(--font-family);
-  font-size: 2rem;
-  font-style: italic;
-  letter-spacing: -0.06em;
+  font-size: 1.62rem;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.045em;
   line-height: 1;
   text-decoration: none;
+  text-transform: lowercase;
+}
+
+.wordmark-mark {
+  width: 0.74em;
+  height: 1.68em;
+  display: block;
+  flex: none;
+  margin: 0 -0.01em -0.09em 0;
+}
+
+.wordmark-letters {
+  display: block;
 }
 
 .status {
